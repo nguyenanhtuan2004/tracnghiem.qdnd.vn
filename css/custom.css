@@ -1,0 +1,252 @@
+.kkv-top-hd {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--main-color-1);
+  padding: 0 20px;
+}
+
+.kkv-top-hd .uk-navbar-container {
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.kkv-top-hd .uk-navbar-left,
+.kkv-top-hd .uk-navbar-right {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.kkv-top-hd .uk-navbar-left {
+  flex: 1 1 auto;
+}
+
+.kkv-top-hd .uk-navbar-right {
+  flex: 0 0 auto;
+  margin-left: auto;
+}
+
+.kkv-top-hd .uk-navbar-left > .uk-flex-middle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 38px;
+  margin: 0;
+}
+
+.kkv-top-hd .uk-width-auto,
+.kkv-top-hd .uk-width-expand {
+  width: auto;
+}
+
+.kkv-top-hd .uk-navbar-left > .uk-flex-middle > *,
+.kkv-top-hd .uk-navbar-right .uk-grid-small > * {
+  padding-left: 0;
+}
+
+.kkv-logo-ttxvn {
+  margin: 0;
+  top: 0;
+}
+
+.kkv-logo-ttxvn img {
+  display: block;
+  width: auto;
+  max-height: 40px;
+  object-fit: contain;
+}
+
+#menuheader {
+  display: block;
+  min-width: 0;
+}
+
+#menuheader .kkv-nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: nowrap;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#menuheader .kkv-nav > li {
+  flex: 0 0 auto;
+  list-style: none;
+}
+
+#menuheader .kkv-nav > li > a {
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  padding: 0 0 0 30px;
+}
+
+#menuheader .kkv-nav > li > a > .icon-grp {
+  left: 0;
+}
+
+#menuheader .kkv-nav > li > a > .icon-medal {
+  left: 0;
+}
+
+.kkv-control .uk-grid-small {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 0;
+}
+
+.kkv-control .uk-grid-small > * {
+  padding: 0;
+}
+
+.kkv-login {
+  top: 0;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.kkv-login span {
+  display: flex;
+  align-items: center;
+}
+
+.kkv-login span a {
+  white-space: nowrap;
+}
+
+.uk-hidden\@l,
+#menumobile {
+  display: none;
+}
+
+#menumobile.is-open {
+  display: block;
+}
+
+.kkv-btn-nav.is-open {
+  color: inherit;
+}
+
+.vanilla-slider .uk-slider-items > li {
+  display: none !important;
+}
+
+.vanilla-slider .uk-slider-items > li.is-visible {
+  display: block !important;
+}
+
+.vanilla-slider .uk-slider-items {
+  justify-content: center;
+}
+
+.kkv-totop {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 160ms ease;
+}
+
+.kkv-totop.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+body[data-page="home"] a[href="index.html"],
+body[data-page="thele"] a[href="the-le.html"],
+body[data-page="giaithuong"] a[href="giai-thuong.html"],
+body[data-page="vaothi"] a[href="vao-thi.html"],
+body[data-page="contact"] a[href="lien-he.html"] {
+  color: var(--main-yellow-color) !important;
+}
+
+body[data-page="home"] #menuheader a[href="index.html"]::after,
+body[data-page="thele"] #menuheader a[href="the-le.html"]::after,
+body[data-page="giaithuong"] #menuheader a[href="giai-thuong.html"]::after,
+body[data-page="vaothi"] #menuheader a[href="vao-thi.html"]::after,
+body[data-page="contact"] #menuheader a[href="lien-he.html"]::after {
+  width: 100%;
+  opacity: 1;
+}
+
+body[data-page="home"] a[href="index.html"] > .icon-grp,
+body[data-page="thele"] a[href="the-le.html"] > .icon-grp,
+body[data-page="giaithuong"] a[href="giai-thuong.html"] > .icon-grp,
+body[data-page="vaothi"] a[href="vao-thi.html"] > .icon-grp,
+body[data-page="contact"] a[href="lien-he.html"] > .icon-grp {
+  background-color: var(--main-yellow-color);
+}
+
+@media (min-width: 960px) {
+  .uk-visible\@l {
+    display: block !important;
+  }
+
+  .uk-hidden\@l {
+    display: none !important;
+  }
+
+  #menumobile {
+    display: none !important;
+  }
+}
+
+@media (max-width: 1199px) {
+  .kkv-top-hd {
+    padding: 0 18px;
+  }
+
+  .kkv-top-hd .uk-navbar-container {
+    gap: 18px;
+  }
+
+  .kkv-top-hd .uk-navbar-left > .uk-flex-middle {
+    gap: 28px;
+  }
+
+  #menuheader .kkv-nav {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 959px) {
+  .kkv-top-hd {
+    padding: 10px 16px;
+  }
+
+  .kkv-top-hd .uk-navbar-container {
+    min-height: 52px;
+  }
+
+  .kkv-top-hd .uk-navbar-left > .uk-flex-middle {
+    gap: 16px;
+  }
+
+  .kkv-logo-ttxvn img {
+    max-height: 32px;
+  }
+
+  .uk-visible\@l,
+  #menuheader {
+    display: none !important;
+  }
+
+  .uk-hidden\@l {
+    display: block !important;
+  }
+
+  .kkv-login {
+    display: none;
+  }
+
+  #menumobile.is-open {
+    display: block !important;
+  }
+}
